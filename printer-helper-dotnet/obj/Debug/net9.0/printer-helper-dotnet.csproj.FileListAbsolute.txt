@@ -1,0 +1,8 @@
+D:\Whizz Marketing Project\Printer\printer-helper-dotnet\obj\Debug\net9.0\printer-helper-dotnet.csproj.AssemblyReference.cache
+D:\Whizz Marketing Project\Printer\printer-helper-dotnet\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Whizz Marketing Project\Printer\printer-helper-dotnet\obj\Debug\net9.0\printer-helper-dotnet.GeneratedMSBuildEditorConfig.editorconfig
+D:\Whizz Marketing Project\Printer\printer-helper-dotnet\obj\Debug\net9.0\printer-helper-dotnet.AssemblyInfoInputs.cache
+D:\Whizz Marketing Project\Printer\printer-helper-dotnet\obj\Debug\net9.0\printer-helper-dotnet.AssemblyInfo.cs
+D:\Whizz Marketing Project\Printer\printer-helper-dotnet\obj\Debug\net9.0\printer-helper-dotnet.csproj.CoreCompileInputs.cache
+D:\Whizz Marketing Project\Printer\printer-helper-dotnet\obj\Debug\net9.0\printer-helper-dotnet.MvcApplicationPartsAssemblyInfo.cs
+D:\Whizz Marketing Project\Printer\printer-helper-dotnet\obj\Debug\net9.0\printer-helper-dotnet.MvcApplicationPartsAssemblyInfo.cache

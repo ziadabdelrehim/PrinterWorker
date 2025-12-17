@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "iidTib+Nnzw=",
+  "success": true,
+  "projectFilePath": "D:\\Whizz Marketing Project\\Printer\\printer-helper-dotnet\\printer-helper-dotnet.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ziada\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\ziada\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\ziada\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.0\\microsoft.win32.systemevents.9.0.0.nupkg.sha512",
+    "C:\\Users\\ziada\\.nuget\\packages\\system.drawing.common\\9.0.0\\system.drawing.common.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

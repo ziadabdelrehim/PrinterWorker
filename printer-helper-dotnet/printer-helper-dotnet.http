@@ -1,0 +1,6 @@
+@printer_helper_dotnet_HostAddress = http://localhost:5056
+
+GET {{printer_helper_dotnet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
